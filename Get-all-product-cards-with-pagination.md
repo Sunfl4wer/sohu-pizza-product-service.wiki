@@ -1,0 +1,194 @@
+# Request
+`/pizza/productcards?size={size}&page={page}`
+# Response
+* The response body consists of 4 part:
+```javascript
+{
+    "code": HTTP status code,
+    "data": the return payload,
+    "meta": {
+        "pagination": {
+            "size": ,
+            "currentPage": ,
+            "offset": ,
+            "previousOffset": ,
+            "nextOffset": ,
+            "pageCount": ,
+            "totalCount": 
+        },
+        "sortedBy":
+    },
+    "links": hateoas links that reference to related relations of the request
+}
+````
+# Contract
+* _size_ must be > 0, an integer value, if provided 0, _size_ will be set to the default value of 5
+* _page_ must be > 0, an integer value, if provided 0, _page_ will be set to the default value of 1
+## Success response
+* Return HTTP 200 (OK)
+* Set the Content-Type, request in the header
+* Data with type List<ProductCard>
+* Meta with info about pagination and sorting
+### Example
+````javascript
+{
+    "code": 200,
+    "data": [
+        {
+            "id": "5eb532edc9cb6804f57f902d",
+            "name": "Fruits de Mer",
+            "imageURL": "/images/Pizza/fruits_de_mer.jpg",
+            "description": "Enjoy the fresh oceanic taste of shrimp and octopus dressed with pesto sauce on a pizza. Dear all seafood lovers, this pizza is made for you!",
+            "pricing": {
+                "size": [
+                    "SMALL",
+                    "MEDIUM"
+                ],
+                "price": [
+                    199000,
+                    299000
+                ],
+                "selected": 1
+            },
+            "additionalOption": {
+                "option": [
+                    "NONE",
+                    "EXTRA_CHEESE",
+                    "DOUBLE_CHEESE"
+                ],
+                "price": [
+                    0,
+                    30000,
+                    40000
+                ],
+                "selected": 0
+            },
+            "category": "PIZZA"
+        },
+        {
+            "id": "5eb532edc9cb6804f57f902e",
+            "name": "Classic Margherita",
+            "imageURL": "/images/Pizza/classic_margherita.jpg",
+            "description": "An Italian classic combination of tomato, mozzarella cheese and fresh basil.",
+            "pricing": {
+                "size": [
+                    "SMALL",
+                    "MEDIUM",
+                    "LARGE"
+                ],
+                "price": [
+                    69000,
+                    119000,
+                    199000
+                ],
+                "selected": 1
+            },
+            "additionalOption": {
+                "option": [
+                    "NONE"
+                ],
+                "price": [
+                    0
+                ],
+                "selected": 0
+            },
+            "category": "PIZZA"
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "size": 2,
+            "currentPage": 1,
+            "offset": 0,
+            "previousOffset": null,
+            "nextOffset": 2,
+            "pageCount": 12,
+            "totalCount": 23
+        },
+        "sortedBy": null
+    },
+    "links": {
+        "links": [
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+                "relation": "First page",
+                "method": "GET"
+            },
+            {
+                "href": null,
+                "relation": "Next page",
+                "method": "GET"
+            },
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+                "relation": "Current page",
+                "method": "GET"
+            },
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=2",
+                "relation": "Next page",
+                "method": "GET"
+            },
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
+                "relation": "Last page",
+                "method": "GET"
+            }
+        ]
+    }
+}
+````
+## Exception response
+1. Out of bound page index
+    * Return HTTP 200 (OK)
+    * Set the Content-Type, request in the header
+    * Data as an empty payload
+    * Meta with info about pagination and sorting
+### Example
+````javascript
+{
+    "code": 200,
+    "data": [],
+    "meta": {
+        "pagination": {
+            "size": 2,
+            "currentPage": null,
+            "offset": 58,
+            "previousOffset": 56,
+            "nextOffset": null,
+            "pageCount": 12,
+            "totalCount": 23
+        },
+        "sortedBy": null
+    },
+    "links": {
+        "links": [
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+                "relation": "First page",
+                "method": "GET"
+            },
+            {
+                "href": null,
+                "relation": "Next page",
+                "method": "GET"
+            },
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=30",
+                "relation": "Current page",
+                "method": "GET"
+            },
+            {
+                "href": null,
+                "relation": "Next page",
+                "method": "GET"
+            },
+            {
+                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
+                "relation": "Last page",
+                "method": "GET"
+            }
+        ]
+    }
+}
+````
