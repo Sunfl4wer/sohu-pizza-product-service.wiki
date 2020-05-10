@@ -188,3 +188,36 @@
     ]
 }
 ````
+2. Bad input request value
+* Return HTTP 400 (BAD_REQUEST)
+* Set the Content-Type, request in the header
+* Return response body with type application/json
+    * First class fields: “errors”
+### Example
+````javascript
+{
+    "errors": {
+        "timestamp": "2020-05-10T16:40:18.769",
+        "status": "BAD_REQUEST",
+        "code": 400,
+        "message": "Bad request format",
+        "reason": "Bad input params.",
+        "where": {
+            "size": "df",
+            "page": "30"
+        },
+        "when": {
+            "size": [
+                "Must be integer",
+                "Must consist only of numeric character [0,1,2,3,4,5,6,7,8,9]",
+                "Must be > 0 and < 100"
+            ],
+            "page": [
+                "Must be integer",
+                "Must consist only of numeric character [0,1,2,3,4,5,6,7,8,9]",
+                "Must be > 0"
+            ]
+        }
+    }
+}
+````
