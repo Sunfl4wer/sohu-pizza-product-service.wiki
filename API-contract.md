@@ -1,5 +1,5 @@
 # Introduction
-API contract for product service to cover requests URL, responses for valid data and error.
+API contract for product service to cover APIs, responses for valid data and error.
 
 # APIs provided
 * [Get all product cards with pagination](https://github.com/Sunfl4wer/sohu-pizza-product-service/wiki/Get-all-product-cards-with-pagination)
