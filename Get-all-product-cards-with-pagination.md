@@ -107,35 +107,33 @@
         },
         "sortedBy": null
     },
-    "links": {
-        "links": [
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
-                "relation": "First page",
-                "method": "GET"
-            },
-            {
-                "href": null,
-                "relation": "Next page",
-                "method": "GET"
-            },
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
-                "relation": "Current page",
-                "method": "GET"
-            },
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=2",
-                "relation": "Next page",
-                "method": "GET"
-            },
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
-                "relation": "Last page",
-                "method": "GET"
-            }
-        ]
-    }
+    "links": [
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+            "relation": "First page",
+            "method": "GET"
+        },
+        {
+            "href": null,
+            "relation": "Previous page",
+            "method": "GET"
+        },
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+            "relation": "Current page",
+            "method": "GET"
+        },
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=2",
+            "relation": "Next page",
+            "method": "GET"
+        },
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
+            "relation": "Last page",
+            "method": "GET"
+        }
+    ]
 }
 ````
 ## Exception response
@@ -161,34 +159,32 @@
         },
         "sortedBy": null
     },
-    "links": {
-        "links": [
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
-                "relation": "First page",
-                "method": "GET"
-            },
-            {
-                "href": null,
-                "relation": "Next page",
-                "method": "GET"
-            },
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=30",
-                "relation": "Current page",
-                "method": "GET"
-            },
-            {
-                "href": null,
-                "relation": "Next page",
-                "method": "GET"
-            },
-            {
-                "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
-                "relation": "Last page",
-                "method": "GET"
-            }
-        ]
-    }
+    "links": [
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=1",
+            "relation": "First page",
+            "method": "GET"
+        },
+        {
+            "href": null,
+            "relation": "Previous page",
+            "method": "GET"
+        },
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=30",
+            "relation": "Current page",
+            "method": "GET"
+        },
+        {
+            "href": null,
+            "relation": "Next page",
+            "method": "GET"
+        },
+        {
+            "href": "http://sohu-pizza-product-service.herokuapp.com/pizza/productcards?size=2&page=12",
+            "relation": "Last page",
+            "method": "GET"
+        }
+    ]
 }
 ````
