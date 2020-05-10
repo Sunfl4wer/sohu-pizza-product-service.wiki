@@ -196,6 +196,10 @@
 }
 ````
 2. Bad input parameter values
+    * Return HTTP 400 (BAD_REQUEST)
+    * Set the Content-Type, request in the header
+    * Return response body with type application/json
+    * First class fields: “errors”
 ````javascript
 {
     "errors": {
