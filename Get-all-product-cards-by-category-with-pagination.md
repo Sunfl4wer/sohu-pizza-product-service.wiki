@@ -195,3 +195,33 @@
     }
 }
 ````
+2. Bad input parameter values
+````javascript
+{
+    "errors": {
+        "timestamp": "2020-05-10T16:44:37.548",
+        "status": "BAD_REQUEST",
+        "code": 400,
+        "message": "Bad request format",
+        "reason": "Bad input params.",
+        "where": {
+            "category": "sad",
+            "size": "df",
+            "page": "30"
+        },
+        "when": {
+            "category": "Must be one of the valid category [PIZZA, SIDE_DISH, DRINK, DESSERT]",
+            "size": [
+                "Must be integer",
+                "Must consist only of numeric character [0,1,2,3,4,5,6,7,8,9]",
+                "Must be > 0 and < 100"
+            ],
+            "page": [
+                "Must be integer",
+                "Must consist only of numeric character [0,1,2,3,4,5,6,7,8,9]",
+                "Must be > 0"
+            ]
+        }
+    }
+}
+````
