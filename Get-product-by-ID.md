@@ -2,10 +2,10 @@
 /pizza/products/{id}
 # Contract
 ## Success response
-    * Return HTTP 200 (OK)
-    * Set the Content-Type, request in the header
-    * Return success response body
-    * Data with type Product
+* Return HTTP 200 (OK)
+* Set the Content-Type, request in the header
+* Return success response body
+* Data with type Product
 ### Example
 ````javascript
 {
