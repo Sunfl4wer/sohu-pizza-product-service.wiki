@@ -189,9 +189,9 @@
 }
 ````
 2. Bad input request value
-* Return HTTP 400 (BAD_REQUEST)
-* Set the Content-Type, request in the header
-* Return response body with type application/json
+    * Return HTTP 400 (BAD_REQUEST)
+    * Set the Content-Type, request in the header
+    * Return response body with type application/json
     * First class fields: “errors”
 ### Example
 ````javascript
