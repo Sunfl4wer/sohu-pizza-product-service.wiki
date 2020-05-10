@@ -1,4 +1,4 @@
-# Request
+# API
 `/pizza/productcards?size={size}&page={page}`
 # Response
 * The response body consists of 4 part:
