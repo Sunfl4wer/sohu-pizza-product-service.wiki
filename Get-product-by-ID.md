@@ -1,11 +1,14 @@
 # API
-/pizza/products/{id}
+`/pizza/products/{id}`
+* Method: GET
 # Contract
 ## Success response
 * Return HTTP 200 (OK)
 * Set the Content-Type, request in the header
-* Return success response body
-* Data with type Product
+* JSON body
+    * Code: 200
+    * Data with type Product
+    * Links with "self" relation
 ### Example
 ````javascript
 {
@@ -30,9 +33,9 @@
 ````
 ## Exception response
 1. Wrong Id format
-    * Return HTTP 400 (BAD_REQUEST)
-    * Set the Content-Type, request in the header
-    * Return error response body
+* Return HTTP 400 (BAD_REQUEST)
+* Set the Content-Type, request in the header
+* Return error response body
 ````javascript
 {
     "errors": {
