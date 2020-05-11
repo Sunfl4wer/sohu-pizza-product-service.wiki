@@ -142,13 +142,13 @@
 ````
 ## Exception response
 1. Out of bound page index
-    * Return HTTP 200 (OK)
-    * Set the Content-Type, request in the header
-    * JSON body
-        * Code: 200
-        * Data with empty payload
-        * Meta with info about pagination and sorting
-       * Links with relations for the current page: "First Page", "Last Page", "Current  Page", "Last Page"
+* Return HTTP 200 (OK)
+* Set the Content-Type, request in the header
+* JSON body
+    * Code: 200
+    * Data with empty payload
+    * Meta with info about pagination and sorting
+    * Links with relations for the current page: "First Page", "Last Page", "Current  Page", "Last Page"
 ### Example
 ````javascript
 {
@@ -196,10 +196,10 @@
 }
 ````
 2. Bad input request value
-    * Return HTTP 400 (BAD_REQUEST)
-    * Set the Content-Type, request in the header
-    * Return response body with type application/json
-    * First class fields: “errors”
+* Return HTTP 400 (BAD_REQUEST)
+* Set the Content-Type, request in the header
+* Return response body with type application/json
+* First class fields: “errors”
 ### Example
 ````javascript
 {
