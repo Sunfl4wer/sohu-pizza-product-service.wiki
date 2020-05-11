@@ -1,5 +1,6 @@
 # API
 `/pizza/productcards?size={size}&page={page}`
+* Method: GET
 # Response
 * The response body consists of 4 part:
 ```javascript
@@ -27,8 +28,11 @@
 ## Success response
 * Return HTTP 200 (OK)
 * Set the Content-Type, request in the header
-* Data with type List<ProductCard>
-* Meta with info about pagination and sorting
+* JSON body
+    * Code: 200
+    * Data with type List<ProductCard>
+    * Meta with info about pagination and sorting
+    * Links with relations for the current page: "First Page", "Last Page", "Current  Page", "Last Page"
 ### Example
 ````javascript
 {
@@ -140,8 +144,11 @@
 1. Out of bound page index
     * Return HTTP 200 (OK)
     * Set the Content-Type, request in the header
-    * Data as an empty payload
-    * Meta with info about pagination and sorting
+    * JSON body
+        * Code: 200
+        * Data with empty payload
+        * Meta with info about pagination and sorting
+       * Links with relations for the current page: "First Page", "Last Page", "Current  Page", "Last Page"
 ### Example
 ````javascript
 {
