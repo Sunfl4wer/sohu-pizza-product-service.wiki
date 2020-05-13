@@ -167,7 +167,7 @@
     * Code: 200
     * Data with type List<ProductCard>
     * Meta with info about pagination and sorting
-    * Links with relations for the current page: "First Page", "Last Page", "Current  Page", "Last Page"
+    * Links with relations for the current page: "First Page", "Previous Page", "Current  Page", "Next Page", "Last Page"
 ### Example
 ````javascript
 {
