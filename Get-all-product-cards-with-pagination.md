@@ -48,7 +48,7 @@
     * Meta with info about pagination and sorting
     * Links with relations for the current page: "First Page", "Previous Page", "Current  Page", "Next Page", "Last Page"
 ### Example
-* Request /pizza/productcards?size=2&page=1
+* Request `/pizza/productcards?size=2&page=1`
     * Method: GET
 * Response
 ````javascript
@@ -167,7 +167,7 @@
     * Meta with info about pagination and sorting
     * Links with relations for the current page: "First Page", "Previous Page", "Current  Page", "Next Page", "Last Page"
 ### Example
-* Request /pizza/productcards?size=2&page=1
+* Request `/pizza/productcards?size=2&page=1`
     * Method: GET
 * Response
 ````javascript
@@ -221,7 +221,7 @@
 * Return response body with type application/json
 * First class fields: “errors”
 ### Example
-* Request /pizza/productcards?size=df&page=1
+* Request `/pizza/productcards?size=df&page=1`
     * Method: GET
 * Response
 ````javascript
