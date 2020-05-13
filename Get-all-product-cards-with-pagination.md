@@ -22,7 +22,7 @@
     "links": hateoas links that reference to related relations of the request
 }
 ````
-* The error response body consists of:
+* The exception response body consists of:
 ```javascript
 {
     "errors": {
