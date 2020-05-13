@@ -22,7 +22,6 @@
     "links": hateoas links that reference to related relations of the request
 }
 ````
-2. The exception response consists of
 * The exception response body consists of:
 ```javascript
 {
