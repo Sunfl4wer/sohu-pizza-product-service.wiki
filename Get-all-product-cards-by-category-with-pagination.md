@@ -53,6 +53,7 @@
     * Meta with info about pagination and sorting
     * Links with relations for the current page: "First Page", "Previous Page", "Current  Page", "Next Page", "Last Page"
 ### Example
+`/pizza/productcards?category={category}&size={size}&page={page}`
 ````javascript
 {
     "code": 200,
