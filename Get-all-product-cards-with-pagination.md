@@ -2,7 +2,7 @@
 `/pizza/productcards?size={size}&page={page}`
 * Method: GET
 # Response
-* The response body consists of 4 part:
+* The pagination response body consists of:
 ```javascript
 {
     "code": HTTP status code,
@@ -20,6 +20,20 @@
         "sortedBy":
     },
     "links": hateoas links that reference to related relations of the request
+}
+````
+* The error response body consists of:
+```javascript
+{
+    "errors": {
+        "timestamp": time stamp,
+        "status": HTTP status,
+        "code": HTTP status code,
+        "message": The error message provided by the service,
+        "reason": The reason for error provided by the service,
+        "where": The part of the request that caused the error,
+        "when": Provide instructions to make the faulty part valid
+    }
 }
 ````
 # Contract
