@@ -173,6 +173,10 @@
     * Meta with info about pagination and sorting
     * Links with relations for the current page: "First Page", "Previous Page", "Current  Page", "Next Page", "Last Page"
 ### Example
+* Request
+`/pizza/productcards?category=PIZZA&size=2&page=30`
+    * Method: GET
+* Response
 ````javascript
 {
     "code": 200,
@@ -225,6 +229,11 @@
 * Set the Content-Type, request in the header
 * Return response body with type application/json
 * First class fields: “errors”
+### Example
+* Request
+`/pizza/productcards?category=MEAT&size=df&page=1`
+    * Method: GET
+* Response
 ````javascript
 {
     "errors": {
@@ -234,7 +243,7 @@
         "message": "Bad request format",
         "reason": "Bad input params.",
         "where": {
-            "category": "sad",
+            "category": "MEAT",
             "size": "df",
             "page": "30"
         },
